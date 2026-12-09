@@ -9,6 +9,6 @@ Entry for the make.fun bounty
 one single-line joke about Wi-Fi passwords, at most 140 characters,
 written by `main.py` to `/output/entry.txt`.
 
-> Our Wi-Fi password is an open house: 'WelcomeHome1' has admitted three neighbors, a dog walker, and a Roomba named Kevin.
+> Our guest Wi-Fi password is an open house: 'WelcomeHome1' let in three neighbors, a dog walker, and a Roomba named Kevin.
 
 Run it with `python3 main.py`.

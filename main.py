@@ -8,7 +8,7 @@ Wi-Fi password, then lands on one concrete, specific detail.
 import os
 
 LINE = (
-    "Our Wi-Fi password is an open house: 'WelcomeHome1' has admitted "
+    "Our guest Wi-Fi password is an open house: 'WelcomeHome1' let in "
     "three neighbors, a dog walker, and a Roomba named Kevin."
 )
 
